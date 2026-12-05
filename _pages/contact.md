@@ -5,7 +5,7 @@ excerpt: "Contact me"
 author_profile: true
 ---
 My contact details
-* E-mail: chidubem.iddianozie [at] ucdconnect.ie
+<!-- * E-mail: chidubem.iddianozie [at] ucdconnect.ie -->
 <!-- * Twitter: [sirchidi_](http://twitter.com/sirchidi_) -->
 <!-- * Academia.edu: [RStuartGeiger](http://georgetown.academia.edu/RStuartGeiger) -->
 <!-- * Flickr: [staeiou](http://www.flickr.com/photos/Staeiou) -->

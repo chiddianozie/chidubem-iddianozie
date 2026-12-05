@@ -80,8 +80,8 @@ analytics:
 author:
   name             : "Chidubem Iddianozie"
   avatar           : "web_profile.png"
-  bio              : CS PhD Student, UCD
-  location         : "Dublin, Ireland"
+  bio              : # CS PhD Student, UCD
+  location         : "London, United Kingdom" # old: Dublin, Ireland
   employer         :
   googlescholar    : #"http://yourfullgooglescholarurl.com"
   email            :
