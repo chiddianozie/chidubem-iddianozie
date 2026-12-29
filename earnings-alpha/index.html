@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <title>Earnings Call Alpha Extractor — Walkthrough</title>
+  <script>
+    const TARGET = "https://gist.github.com/chiddianozie/18eee9cee1b0b1e8bc94534c4ca9eb9c";
+    const ref = new URLSearchParams(window.location.search).get("ref");
+    const trackPath = ref ? `/earnings-alpha?ref=${encodeURIComponent(ref)}` : "/earnings-alpha";
+
+    let redirected = false;
+    function go() {
+      if (!redirected) {
+        redirected = true;
+        window.location.replace(TARGET);
+      }
+    }
+
+    window.goatcounter = { no_onload: true };
+    function fireCountAndRedirect() {
+      if (window.goatcounter && typeof window.goatcounter.count === "function") {
+        window.goatcounter.count({
+          path: trackPath,
+          title: "Earnings Call Alpha Extractor (Gist Redirect)",
+        });
+        setTimeout(go, 300);
+      } else {
+        go();
+      }
+    }
+
+    setTimeout(go, 900);
+  </script>
+  <script
+    data-goatcounter="https://chidubem.goatcounter.com/count"
+    async
+    src="https://gc.zgo.at/count.js"
+    onload="fireCountAndRedirect()"
+    onerror="go()">
+  </script>
+  <noscript>
+    <meta http-equiv="refresh" content="0;url=https://gist.github.com/chiddianozie/18eee9cee1b0b1e8bc94534c4ca9eb9c" />
+  </noscript>
+</head>
+<body>
+  <p>Redirecting to walkthrough… <a href="https://gist.github.com/chiddianozie/18eee9cee1b0b1e8bc94534c4ca9eb9c">Click here if not redirected</a>.</p>
+</body>
+</html>
